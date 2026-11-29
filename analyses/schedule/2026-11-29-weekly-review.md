@@ -1,7 +1,7 @@
 ---
 date: 2026-11-29
 type: weekly-review
-summary: Reviews Nov 24–29, the first week of the interim block after PRT was canceled. 72.4 km against ~66. Four days carried session-level load (Tue Kundo 127, Thu 3×10 125, Fri long 230 with a pickup finish, Sat trail push 126), and Patrik feels OK. He is now in a **no-goal, by-feel period until early January**. The next race is **Stockholm Marathon (early June 2027)**, and its build starts in the new year. Prescribes Nov 30 – Dec 13 as a light skeleton with guardrails rather than a strict plan.
+summary: Reviews Nov 24–29, the first week of the interim block after PRT was canceled. 72.4 km against ~66. There were three hard days (Tue Kundo 127, Thu 3×10 125, and an unplanned Sat trail push 126) plus a 21 km Friday long with a pickup finish (TRIMP 230), and Patrik feels OK. He is now in a **no-goal, by-feel period until early January**. The next race is **Stockholm Marathon (Sat May 29, 2027)**, and its build starts in the new year. Prescribes Nov 30 – Dec 13 as a light skeleton with guardrails rather than a strict plan.
 ---
 
 # Weekly review — Nov 24 to 29 (interim block, week 1)
@@ -21,7 +21,7 @@ Reviewed against `2026-11-24-prt-canceled-interim-threshold-block.md`, which pre
 | Sat 28 | Family run, Z1 12–15 km, maintenance strength | **Spontaneous solo 10.3 km hilly trail loop** (194 m), avg HR 152, pushed at the end. The same loop as Nov 19, a bit faster. No strength. · Altra Lone Peak 9+ | 126 |
 | Sun 29 | 8–10 km easy, or off | 17.5 km family run with Emma, HR 126. This is Saturday's family run, moved a day ✅ · ASICS Superblast 3 | low |
 
-**Four days in six carried session-level load.** The plan's stated risk was three stress days in a row (Thu–Sat), and that is what happened, with Tuesday on top. Patrik feels OK, the knee is quiet and the Sunday HR is low (126 at family pace), so no cost is visible yet. The pattern still matters: if it continues, it adds up.
+**Three hard days (Tue, Thu, Sat) plus the long run.** Saturday was the unplanned one. With it, Thu–Sat became the three stress days in a row that the plan warned against. Patrik feels OK. He reported no knee complaint, and his Sunday HR was low (126 at family pace), so no cost is visible yet. The pattern still matters: if it keeps happening, the load adds up.
 
 **Thursday's pace isn't a fitness read.** The reps were 4:31 at HR 158–161, against an expected 4:15–4:20 at 160. They were run on gravel and snow in the Megablast, chosen for stability, not on the tarmac Kundo uses. The surface explains most of the 10–15 s/km gap. Reps 1–2 felt controlled, rep 3 felt harder and went 2–4 bpm over the cap. HR is a more reliable guide than pace on snow, so the cap was the right tool. It just slipped in the last rep.
 
@@ -31,12 +31,12 @@ Reviewed against `2026-11-24-prt-canceled-interim-threshold-block.md`, which pre
 - **Friday's late HR: the first read was wrong.** The characterization read km 14–21 as fatigue drift carried over from Thursday. Patrik disagreed: he picked up the pace over the last ~5 km. **The splits agree with him:**
   - Km 19–21 ran 5:07–5:20, against 5:23–5:38 for km 14–18.
   - The last 0.4 km was an uphill finish.
-  - At matched pace through the middle (km 7–12 vs 14–18, ~5:20–5:38), drift is ~+5 bpm. That's normal for a 2 h run in the cold the day after a session.
+  - At matched pace through the middle (km 7–12 vs 14–18, ~5:20–5:38), drift is ~+5 bpm. That's ordinary for a 2 h run the day after a session.
 
-  **Decision:** Friday was an easy long run with a pickup finish, not a fatigue signal. The Friday watch item, that a high Friday HR means Thursday cost too much, did not fire.
+  **Decision:** Friday was an easy long run with a pickup finish. The high late HR is mostly the pickup and the uphill finish, not fatigue. The Friday watch item (5+ bpm high means Thursday cost too much) is **inconclusive**: the matched-pace drift sits right at the threshold, and Patrik feels fine. Check it again after the Dec 3 session.
 - **Saturday: a spontaneous moderate trail loop instead of an easy day.** It came after the Thursday session and a long run. **Decision:** accepted as part of the by-feel period. From now on it counts as a hard day: at HR 150+ that loop costs as much as a session (TRIMP 126, close to Kundo).
 - **No strength since Nov 15.** **Decision:** strength is the one structured element kept in the by-feel period (see guardrails). It's the part of this block that pays off later, for marathon economy and the left knee/shins.
-- **Direction: a no-goal period, by feel, until early January.** The next race is **Stockholm Marathon, early June 2027** (date to confirm). Its build starts early next year with `setup-training-plan`. **Decision:** the rest of this block is a light skeleton plus guardrails, not a day-by-day prescription. The Nov 24 file's Thursday-session progression stays as a menu Patrik can pick from, not a requirement.
+- **Direction: a no-goal period, by feel, until early January.** The next race is **Stockholm Marathon, Sat May 29, 2027**. Its build starts early next year with `setup-training-plan`. **Decision:** the rest of this block is a light skeleton plus guardrails, not a day-by-day prescription. The Nov 24 file's Thursday-session progression stays as a menu Patrik can pick from, not a requirement.
 
 ## Guardrails for the by-feel period (to early January)
 
@@ -81,13 +81,13 @@ The skeleton below is a default, not a requirement. Swap days by feel within the
 - **Easy HR on the family run.** At ~6:00–6:30 pace it sits at ~123–126 (Nov 21, Nov 29). If it creeps to 130+, either the hard days are costing more than they feel or volume has slipped.
 - **The left knee/foot.** Quiet since Nov 13. It decides whether Mondays come back on Dec 7.
 - **Strength actually happening.** It was skipped for two weeks running. If it slips again, make it one fixed session (Tue evening) and drop the rest.
-- **Stockholm Marathon date.** Confirm it. The build starts with `setup-training-plan` in early January; ~20–22 weeks out is the usual marathon block length.
+- **Stockholm Marathon, Sat May 29, 2027.** Early January is ~20 weeks out, a normal marathon block. Start it with `setup-training-plan` in the first week of January.
 
 ## What changes from the prior plan, and why
 
-- **From a structured block to by feel with guardrails.** Patrik wants to run by feel until the marathon build starts in January. That's reasonable: there's no race to protect, and the aerobic base is high. The guardrails cover the two risks that remain: stacking hard days (week 1 had four) and letting easy volume slide (his HR detrains quickly below ~70 km).
+- **From a structured block to by feel with guardrails.** Patrik wants to run by feel until the marathon build starts in January. That's reasonable: there's no race to protect, and the aerobic base is high. The guardrails cover the two risks that remain: stacking hard days (week 1 had three, including Thu–Sat in a row) and letting easy volume slide (his HR detrains quickly below ~70 km).
 - **The Thursday session is optional.** It stays as a menu (4×8, then 2×15) at the same cap. On snow, read HR only.
 - **A spontaneous hard trail loop is allowed, and it counts as a hard day.**
-- **The next goal is set: Stockholm Marathon, early June 2027.** This interim block becomes the off-season before that build, not its base phase. A new season plan comes in January.
+- **The next goal is set: Stockholm Marathon, Sat May 29, 2027.** This interim block becomes the off-season before that build, not its base phase. A new season plan comes in January.
 - **Friday's late-HR read was corrected** after Patrik pointed out the pickup. The splits confirm it.
 - **Kept from the Nov 24 file:** Tuesday Kundo as set, heavy strength Tuesday evening, ~20 km Friday easy, the shoe rule, the armband, and Mondays returning after Dec 6 if the knee stays quiet.
