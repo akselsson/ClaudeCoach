@@ -1,7 +1,7 @@
 ---
 date: 2026-12-08
 type: weekly-review
-summary: Reviews Nov 30 – Dec 8, week 2 of the by-feel period. 45 km, cut short by weekend travel (not a trend, no catch-up). Hard-day guardrails held, with two quality days a week. Both threshold formats look slightly better at the same HR, but the surface confounds it. Strength has now missed four weeks running, so it shrinks to one fixed session. Vietnam trip Dec 25 – Jan 8 is fully by feel, so the Stockholm Marathon build (May 29) now starts after the return (~Jan 9–11). Prescribes Dec 9 – Dec 22 plus a Dec 23–24 bridge.
+summary: Reviews Nov 30 – Dec 8, week 2 of the by-feel period. 45 km, cut short by weekend travel (not a trend, no catch-up). Hard-day guardrails held, with two quality days a week. Both threshold formats look slightly better at the same HR, but the surface confounds it. Strength has now missed four weeks running, so it shrinks to one fixed session. Thursday holds ~30 min of work at the cap instead of progressing duration, because Patrik wants consistent training. Three Singles-style sessions a week are on the table for the January framework decision. Vietnam trip Dec 25 – Jan 8 is fully by feel, so the Stockholm Marathon build (May 29) now starts after the return (~Jan 9–11). Prescribes Dec 9 – Dec 22 plus a Dec 23–24 bridge.
 ---
 
 # Weekly review — Nov 30 to Dec 8 (by-feel period, week 2)
@@ -48,7 +48,9 @@ Reviewed against `2026-11-29-weekly-review.md`, a light skeleton with guardrails
 
 ## Next 14 days — Dec 9 to Dec 22
 
-The skeleton is a default; swap days by feel within the guardrails. The Thursday menu continues the Nov 24 progression (3×10 → 4×8 → 2×15 → 3×12 → 2×20). The 3×10 has been done twice, so the next steps are 2×15 and 3×12, at the same cap of 160–162. That cap deliberately sits ~5 bpm under the ~165–169 threshold.
+The skeleton is a default; swap days by feel within the guardrails.
+
+**Thursday holds ~30 min of work at the cap instead of progressing.** The Nov 24 menu (3×10 → 4×8 → 2×15 → 3×12 → 2×20) was a 4–6 week progression for an interim block. Patrik now wants consistent training with no race until May, so duration stays fixed and **pace at the cap is the progress measure**. Rotate formats at the same total work if you want variety: 3×10 / 1–1.5 min, 5×6 / 1 min, or 8–10×3 min / 1 min. The cap stays 160–162, deliberately ~5 bpm under the ~165–169 threshold.
 
 ### Rest of the week of Dec 7 — ~65–70 km
 
@@ -56,7 +58,7 @@ The skeleton is a default; swap days by feel within the guardrails. The Thursday
 |---|---|---|
 | Tue Dec 8 | ✅ Kundo 5×6. **Evening: strength, if it happens tonight.** | Endorphin Speed |
 | Wed Dec 9 | Off. | |
-| Thu Dec 10 | **Optional session:** 2×15 min / 2 min jog, HR cap 160–162, ~13 km total. Flat road or track if it's clear, gravel is fine. **Or** 10–12 km easy. | Endorphin / Adios (tarmac), Megablast (gravel/snow) |
+| Thu Dec 10 | **Optional session:** ~30 min of work at HR cap 160–162 (3×10, 5×6 or 8–10×3), ~12–13 km total. Flat road or track if it's clear, gravel is fine. **Or** 10–12 km easy. | Endorphin / Adios (tarmac), Megablast (gravel/snow) |
 | Fri Dec 11 | 20–22 km long, easy, HR <140–145. A pickup over the last 2–3 km is fine. | Torin / Superblast / Megablast · Tecton if partly trail |
 | Sat Dec 12 – Sun Dec 13 | Family run (Z1, 14–16 km) on one day; the other day is easy or off. Thursday is the second hard day, so the weekend stays easy. | Superblast / Megablast · Lone Peak / Tecton |
 
@@ -67,7 +69,7 @@ The skeleton is a default; swap days by feel within the guardrails. The Thursday
 | Mon Dec 14 | **Optional sixth day:** 8–10 km easy, HR <140, no strides. | Torin / Superblast |
 | Tue Dec 15 | Kundo as set. **Strength (the one session).** | Endorphin Speed |
 | Wed Dec 16 | Off. | |
-| Thu Dec 17 | **Optional session:** 3×12 min / 1 min jog, HR cap 160–162, ~14 km total. **Or** easy. | as above |
+| Thu Dec 17 | **Optional session:** ~30 min of work at the cap, same as Dec 10. Repeating the Dec 10 format gives a clean pace comparison. **Or** easy. | as above |
 | Fri Dec 18 | 20–22 km long, easy. | Torin / Superblast / Megablast |
 | Sat Dec 19 – Sun Dec 20 | Family run plus the flex day, with the same rule. | |
 
@@ -84,10 +86,27 @@ The skeleton is a default; swap days by feel within the guardrails. The Thursday
 
 No plan. One note: **HR in heat and humidity is unreadable**. It runs 10–15 bpm high at easy pace, so run by feel and early in the morning. After Jan 8, HR-at-pace will be up for a week or two, from heat adaptation wearing off and probably lower volume. That's detraining or the climate change, not illness, and it isn't a reason to hold back the marathon build.
 
+## Direction: consistent training, Singles on the table for January
+
+Raised by Patrik on Dec 8: no immediate race, so the aim is consistent training. He may move to **three sub-threshold sessions a week (Norwegian Singles)** once two a week feels comfortable. **This is for the January marathon plan (`setup-training-plan`) to decide.** It rewrites the training-style section of `../preferences/` (polarized since May 2026, chosen for ultra injury risk; Norwegian-style was rejected then as too risky mid-build). For a marathon with no build underway, that reasoning no longer holds as strongly.
+
+What the decision depends on:
+
+- **Kundo is the crux, not the third day.** Singles works only if *every* session stays under threshold. Kundo 5×6 currently runs at 165–169, with the last rep going to 170+ (Dec 1 and Dec 8). Kundo plus two capped sessions is polarized with extras, not Singles. **Open question for January: will Patrik run Kundo at the 160–162 cap regardless of the group's pace?** His history says this is hard: the 4×4 "at threshold" was prescribed twice and held neither time.
+- **The third session's slot.** With the Friday long and the family run fixed, it goes on **Sunday**, or Saturday when the family run is on Sunday. That gives Tue / Thu / Sun with easy days between. Not Saturday straight after Thu and Fri: that stacks three days.
+- **Sizing.** Keep ~30 min of work per session, so ~20–25% of weekly volume at 70+ km. Fixed formats, with pace at the cap as the progress measure.
+- **The guardrails change.** "Max two hard days" becomes "only Kundo may go above the cap, and only by choice". The Friday long stays easy.
+- **Readiness gate (through Dec 22):**
+  - Thursday reps end with one more left in the tank.
+  - Friday easy HR is normal the next day.
+  - Family-run HR stays ~123–126.
+
+  If all three hold, January can open with three sessions a week. Vietnam breaks continuity, so don't start the third session before then.
+
 ## What I'm watching for
 
 - **Strength actually happening.** One session a week is now the whole ask. If it still doesn't happen by Dec 22, drop it from these files rather than carrying it as a fiction, and revisit it in the marathon plan.
-- **Thursday at the cap.** 2×15 and 3×12 are the first steps above 30 min of work. If HR reaches ~165 in the second half of a rep, the format is too long for now: go back to 3×10.
+- **Thursday at the cap.** Pace at 160–162 is the progress measure, read on tarmac or packed gravel. Snow doesn't count. The reps should end with one more left in the tank.
 - **Easy HR on the family run** at ~6:00–6:30 pace, normally ~123–126. If it reaches 130+, something is costing more than it feels.
 - **Hard-day count.** Two a week is holding. Keep it that way.
 
@@ -96,6 +115,6 @@ No plan. One note: **HR in heat and humidity is unreadable**. It runs 10–15 bp
 - **The marathon build moves to after Vietnam (~Jan 9–11)**, from "first week of January". The trip runs Dec 25 – Jan 8. Start it with `setup-training-plan` on return. Expect returning HR to read high, and don't let that trim the opening volume.
 - **Strength shrinks to one fixed session a week** and the maintenance session is dropped, as the Nov 29 file committed to if it slipped again.
 - **Mondays are back** (the knee stayed quiet through Dec 6).
-- **The Thursday menu advances** to 2×15, then 3×12, at the same cap.
+- **Thursday stops progressing duration** and holds ~30 min of work at the cap. *(The first version of this file advanced it to 2×15 and 3×12 by carrying over the Nov 24 interim-block menu. Patrik questioned it: with no race and a goal of consistent training, fixed work time with pace as the measure fits better.)*
 - **The Tecton X3 is an accepted trail shoe** alongside the Lone Peak.
 - **Kept from the Nov 29 file:** the by-feel framing, the six guardrails (4 and 5 amended), Kundo as set, the ~20 km easy Friday, and the ~65–75 km weekly defaults. There's no catch-up for the travel week.
