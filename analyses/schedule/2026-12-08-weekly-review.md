@@ -52,13 +52,42 @@ The skeleton is a default; swap days by feel within the guardrails.
 
 **Thursday holds ~30 min of work at the cap instead of progressing.** The Nov 24 menu (3×10 → 4×8 → 2×15 → 3×12 → 2×20) was a 4–6 week progression for an interim block. Patrik now wants consistent training with no race until May, so duration stays fixed and **pace at the cap is the progress measure**. Rotate formats at the same total work if you want variety: 3×10 / 1–1.5 min, 5×6 / 1 min, or 8–10×3 min / 1 min. The cap stays 160–162, deliberately ~5 bpm under the ~165–169 threshold.
 
+**Treadmill incline option for Thursday (added Dec 8, Patrik's idea): 10×3 min / 1 min at ~9 km/h and 8–10% incline.** Use it on snowy or icy weeks, or every other week. 9 km/h at 10% costs roughly what ~4:15–4:20/km does on the flat, so it does the same sub-threshold job. It has three extra advantages:
+
+- **A readable measure on snow weeks:** HR at a fixed speed and incline replaces pace at a fixed HR.
+- **Much less impact**, which helps the shins.
+- **A start on the 2027 "more hills" note.**
+
+Last winter's four sessions, all in the Evo SL (treadmill). HR is the per-rep lap average, which includes the ~1 min climb, so end-of-rep HR runs ~5–8 bpm higher:
+
+| Date | Setting | Rep HR, rep 1 → 10 | Note |
+|---|---|---|---|
+| Jan 14 | 9 km/h, 10% | 152 → 164 | Back half over the cap, peaks 170+ |
+| Jan 26 | 10 km/h, 8.5–9% | 148 → 161 | **Best fit to the cap** |
+| Mar 4 | 9 km/h, 10% | 152–160 for reps 1–9 | Rep 10 at 11 km/h (168, peak 182) |
+| Mar 11 | 9.5 km/h, 10% | 147 → 167 | Back half over the cap |
+
+At last winter's fitness, the second half crossed 160–162. Threshold has improved since (4:20–4:30 → 4:05–4:15), so **treat the first session as calibration:**
+
+- Start at 9 km/h and 10%.
+- Hold the cap on end-of-rep HR.
+- If reps 6–10 go over, drop the incline 1% before touching the speed.
+- Then keep the setting fixed for weeks and watch HR fall.
+
+Caveats:
+
+- **Calves and Achilles** carry much more load at 10%. Watch them on Friday's long run the next day.
+- **Use a fan** (indoor HR runs high) and wear the armband.
+- **Use the Evo SL (treadmill) shoe**, which is within the ≤10 km rule.
+- **Avoid the flatter, faster variant.** On Dec 29, 2025, 5% at 12 km/h felt too hard and the left leg started acting up. Keep the incline high and the speed low.
+
 ### Rest of the week of Dec 7 — ~65–70 km
 
 | Day | Default | Shoe |
 |---|---|---|
 | Tue Dec 8 | ✅ Kundo 5×6. **Evening: strength, if it happens tonight.** | Endorphin Speed |
 | Wed Dec 9 | Off. | |
-| Thu Dec 10 | **Optional session:** ~30 min of work at HR cap 160–162 (3×10, 5×6 or 8–10×3), ~12–13 km total. Flat road or track if it's clear, gravel is fine. **Or** 10–12 km easy. | Endorphin / Adios (tarmac), Megablast (gravel/snow) |
+| Thu Dec 10 | **Optional session:** ~30 min of work at HR cap 160–162 (3×10, 5×6 or 8–10×3), ~12–13 km total. Flat road or track if it's clear, gravel is fine. **Or treadmill 10×3 at 9 km/h and 10% (calibration, see above).** **Or** 10–12 km easy. | Endorphin / Adios (tarmac), Megablast (gravel/snow), Evo SL (treadmill) |
 | Fri Dec 11 | 20–22 km long, easy, HR <140–145. A pickup over the last 2–3 km is fine. | Torin / Superblast / Megablast · Tecton if partly trail |
 | Sat Dec 12 – Sun Dec 13 | Family run (Z1, 14–16 km) on one day; the other day is easy or off. Thursday is the second hard day, so the weekend stays easy. | Superblast / Megablast · Lone Peak / Tecton |
 
@@ -94,6 +123,7 @@ What the decision depends on:
 
 - **Kundo is the crux, not the third day.** Singles works only if *every* session stays under threshold. Kundo 5×6 currently runs at 165–169, with the last rep going to 170+ (Dec 1 and Dec 8). Kundo plus two capped sessions is polarized with extras, not Singles. **Open question for January: will Patrik run Kundo at the 160–162 cap regardless of the group's pace?** His history says this is hard: the 4×4 "at threshold" was prescribed twice and held neither time.
 - **The third session's slot.** With the Friday long and the family run fixed, it goes on **Sunday**, or Saturday when the family run is on Sunday. That gives Tue / Thu / Sun with easy days between. Not Saturday straight after Thu and Fri: that stacks three days.
+- **Treadmill incline as one of the sessions** (10×3 at ~9 km/h and 8–10%) fits Singles well: it's a standard Singles format. It works through about February. In the last 8–10 weeks before May 29, flat sessions at marathon pace and sub-threshold pace should take over, because the incline builds the engine but not fast flat running economy.
 - **Sizing.** Keep ~30 min of work per session, so ~20–25% of weekly volume at 70+ km. Fixed formats, with pace at the cap as the progress measure.
 - **The guardrails change.** "Max two hard days" becomes "only Kundo may go above the cap, and only by choice". The Friday long stays easy.
 - **Readiness gate (through Dec 22):**
@@ -116,5 +146,6 @@ What the decision depends on:
 - **Strength shrinks to one fixed session a week** and the maintenance session is dropped, as the Nov 29 file committed to if it slipped again.
 - **Mondays are back** (the knee stayed quiet through Dec 6).
 - **Thursday stops progressing duration** and holds ~30 min of work at the cap. *(The first version of this file advanced it to 2×15 and 3×12 by carrying over the Nov 24 interim-block menu. Patrik questioned it: with no race and a goal of consistent training, fixed work time with pace as the measure fits better.)*
+- **Treadmill incline 10×3 is added as a Thursday option**, at Patrik's suggestion. It suits winter weeks, gives a readable HR-at-fixed-load measure and is easier on the shins. It's calibrated against last winter's four sessions.
 - **The Tecton X3 is an accepted trail shoe** alongside the Lone Peak.
 - **Kept from the Nov 29 file:** the by-feel framing, the six guardrails (4 and 5 amended), Kundo as set, the ~20 km easy Friday, and the ~65–75 km weekly defaults. There's no catch-up for the travel week.
